@@ -1,0 +1,1 @@
+# seminaty-golang
